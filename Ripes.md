@@ -228,11 +228,11 @@ Ripes - визуальный симулятор компьютерной арх�
 
 ## 5. Макеты UI
 
-**Макет UI - Клавиатура**
+**Макет UI - Клавиатура** \\
 ![](https://github.com/moevm/mse1h2026-ripes/blob/master/img/keyboard.png)
 
-**Макет UI - Семисегментный дисплей**
+**Макет UI - Семисегментный дисплей** \\
 ![](https://github.com/moevm/mse1h2026-ripes/blob/master/img/7s.png)
 
-**Макет UI - Мышь**
+**Макет UI - Мышь** \\
 ![](https://github.com/moevm/mse1h2026-ripes/blob/master/img/mouse.png)
