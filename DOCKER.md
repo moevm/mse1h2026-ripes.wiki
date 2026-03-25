@@ -23,7 +23,7 @@ https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.3.0-2020.04.1-
    ```
    (для Windows лучше использовать `/`, а не `\`)
 
-3. После запуска в программе надо будет зайти в  edit-settings-compiler и compiler path указать /home/developer/toolchain/bin/riscv64-unknown-elf-gcc
+3. После запуска в программе надо будет зайти в edit-settings-compiler и в compiler path указать /home/developer/toolchain/bin/riscv64-unknown-elf-gcc
 
 ## Запуск/остановка
 Запуск:
