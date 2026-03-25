@@ -33,14 +33,9 @@ RISCV_TOOLCHAIN_DIR=C:/projects/tools/riscv64-unknown-elf-gcc-8.3.0-2020.04.1-x8
 
 ## Запуск/остановка
 
-### Запуск (без toolchain)
+### Запуск
 ```bash
 docker compose up -d
-```
-
-### Запуск (с toolchain)
-```bash
-docker compose -f docker-compose.yml -f docker-compose.toolchain.yml up -d
 ```
 
 Остановка:
