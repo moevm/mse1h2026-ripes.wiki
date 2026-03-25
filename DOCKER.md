@@ -28,7 +28,7 @@ https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.3.0-2020.04.1-
 ## Запуск/остановка
 Запуск:
 ```bash
-docker compose up
+docker compose up -d
 ```
 
 Остановка:
